@@ -41,10 +41,28 @@
     </a>
     <div class="header-right">
       <button id="lang-toggle" class="language" type="button" aria-label="Switch language to Spanish">EN</button>
-      <button id="menu-toggle" type="button" aria-controls="site-menu" aria-expanded="false">
-        <span class="menu-word">menu</span>
-        <span class="menu-icon" aria-hidden="true"><i></i><i></i></span>
-      </button>
+      <div class="header-actions">
+        <button id="sponsor-header-btn" class="solana-btn solana-btn--header" type="button" data-open-solana aria-haspopup="dialog" aria-controls="solana-dialog">
+          <svg class="solana-mark" viewBox="0 0 397.7 311.7" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="sol-grad-header" x1="0%" y1="100%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#f39200"/>
+                <stop offset="52%" stop-color="#e94e1b"/>
+                <stop offset="100%" stop-color="#9945FF"/>
+              </linearGradient>
+            </defs>
+            <path fill="url(#sol-grad-header)" d="M64.6 237.9c2.4-2.4 5.7-3.8 9.2-3.8h317.4c5.8 0 8.7 7 4.6 11.1l-62.7 62.7c-2.4 2.4-5.7 3.8-9.2 3.8H6.5c-5.8 0-8.7-7-4.6-11.1l62.7-62.7z"/>
+            <path fill="url(#sol-grad-header)" d="M64.6 3.8C67.1 1.4 70.4 0 73.8 0h317.4c5.8 0 8.7 7 4.6 11.1l-62.7 62.7c-2.4 2.4-5.7 3.8-9.2 3.8H6.5c-5.8 0-8.7-7-4.6-11.1L64.6 3.8z"/>
+            <path fill="url(#sol-grad-header)" d="M333.1 120.1c-2.4-2.4-5.7-3.8-9.2-3.8H6.5c-5.8 0-8.7 7-4.6 11.1l62.7 62.7c2.4 2.4 5.7 3.8 9.2 3.8h317.4c5.8 0 8.7-7 4.6-11.1l-62.7-62.7z"/>
+          </svg>
+          <span class="solana-btn-label" data-i18n="sponsorLabel">Sponsor</span>
+          <span class="solana-btn-pill">SOL</span>
+        </button>
+        <button id="menu-toggle" type="button" aria-controls="site-menu" aria-expanded="false">
+          <span class="menu-word">menu</span>
+          <span class="menu-icon" aria-hidden="true"><i></i><i></i></span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -55,6 +73,22 @@
       <a href="#orchard" data-i18n="navOrchard">Our orchard</a>
       <a href="#rituals" data-i18n="navRituals">Little rituals</a>
       <a href="#contact" data-i18n="navContact">Say hello</a>
+      <button id="sponsor-menu-btn" class="solana-btn solana-btn--menu" type="button" data-open-solana aria-haspopup="dialog" aria-controls="solana-dialog">
+        <svg class="solana-mark" viewBox="0 0 397.7 311.7" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="sol-grad-menu" x1="0%" y1="100%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#f39200"/>
+              <stop offset="52%" stop-color="#e94e1b"/>
+              <stop offset="100%" stop-color="#9945FF"/>
+            </linearGradient>
+          </defs>
+          <path fill="url(#sol-grad-menu)" d="M64.6 237.9c2.4-2.4 5.7-3.8 9.2-3.8h317.4c5.8 0 8.7 7 4.6 11.1l-62.7 62.7c-2.4 2.4-5.7 3.8-9.2 3.8H6.5c-5.8 0-8.7-7-4.6-11.1l62.7-62.7z"/>
+          <path fill="url(#sol-grad-menu)" d="M64.6 3.8C67.1 1.4 70.4 0 73.8 0h317.4c5.8 0 8.7 7 4.6 11.1l-62.7 62.7c-2.4 2.4-5.7 3.8-9.2 3.8H6.5c-5.8 0-8.7-7-4.6-11.1L64.6 3.8z"/>
+          <path fill="url(#sol-grad-menu)" d="M333.1 120.1c-2.4-2.4-5.7-3.8-9.2-3.8H6.5c-5.8 0-8.7 7-4.6 11.1l62.7 62.7c2.4 2.4 5.7 3.8 9.2 3.8h317.4c5.8 0 8.7-7 4.6-11.1l-62.7-62.7z"/>
+        </svg>
+        <span class="solana-btn-label" data-i18n="sponsorLabel">Sponsor</span>
+        <span class="solana-btn-pill">SOL</span>
+      </button>
     </div>
     <p class="menu-tagline" data-i18n="tagline">A little sun, preserved.</p>
   </nav>
@@ -369,6 +403,130 @@
       <p data-i18n="privacyP1">This concept website uses no analytics, advertising, tracking cookies, or forms that send personal information. Its interactions run in your browser.</p>
       <p data-i18n="privacyP2">Fonts are loaded from Google Fonts. Your browser contacts that service to display them; system fonts are used if the service is unavailable.</p>
       <p data-i18n="privacyP3">No purchases, subscriptions, or account registrations are offered.</p>
+    </div>
+  </dialog>
+
+  <dialog id="solana-dialog" class="solana-dialog" aria-labelledby="solana-dialog-title">
+    <button class="dialog-close solana-dialog-close" type="button" aria-label="Close Solana sponsorship dialog">
+      <span aria-hidden="true">×</span>
+    </button>
+
+    <div class="solana-grid">
+      <aside class="solana-qr-panel">
+        <div class="solana-network-badge">
+          <svg class="solana-mark solana-mark--modal" viewBox="0 0 397.7 311.7" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="sol-grad-modal" x1="0%" y1="100%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#f39200"/>
+                <stop offset="52%" stop-color="#e94e1b"/>
+                <stop offset="100%" stop-color="#9945FF"/>
+              </linearGradient>
+            </defs>
+            <path fill="url(#sol-grad-modal)" d="M64.6 237.9c2.4-2.4 5.7-3.8 9.2-3.8h317.4c5.8 0 8.7 7 4.6 11.1l-62.7 62.7c-2.4 2.4-5.7 3.8-9.2 3.8H6.5c-5.8 0-8.7-7-4.6-11.1l62.7-62.7z"/>
+            <path fill="url(#sol-grad-modal)" d="M64.6 3.8C67.1 1.4 70.4 0 73.8 0h317.4c5.8 0 8.7 7 4.6 11.1l-62.7 62.7c-2.4 2.4-5.7 3.8-9.2 3.8H6.5c-5.8 0-8.7-7-4.6-11.1L64.6 3.8z"/>
+            <path fill="url(#sol-grad-modal)" d="M333.1 120.1c-2.4-2.4-5.7-3.8-9.2-3.8H6.5c-5.8 0-8.7 7-4.6 11.1l62.7 62.7c2.4 2.4 5.7 3.8 9.2 3.8h317.4c5.8 0 8.7-7 4.6-11.1l-62.7-62.7z"/>
+          </svg>
+          <span data-i18n="solanaNetworkBadge">SOLANA MAINNET · SOL / USDC</span>
+        </div>
+
+        <div class="solana-qr-card">
+          <img
+            id="solana-qr-img"
+            src="assets/images/solana-qr.png"
+            alt="Solana Pay QR code for Solmora official sponsorship wallet"
+            width="280"
+            height="280"
+            decoding="async"
+          >
+        </div>
+
+        <p class="solana-qr-help" data-i18n="solanaQrHelp">
+          Scan with Phantom, Solflare, Backpack, or any Solana Pay wallet
+        </p>
+      </aside>
+
+      <div class="solana-body">
+        <span class="solana-eyebrow" data-i18n="solanaEyebrow">WEB3 SPONSORSHIP &amp; OPEN-SOURCE SUPPORT</span>
+        <h2 id="solana-dialog-title" class="solana-title" data-i18n="solanaTitle">SUPPORT SOLMORA WITH SOLANA</h2>
+        <p class="solana-intro" data-i18n="solanaIntro">
+          Sponsor the open-source Solmora Mediterranean pantry showcase or verify your contribution on-chain via the Solana Network (SOL or USDC).
+        </p>
+
+        <div class="solana-wallet-box">
+          <div class="solana-wallet-head">
+            <span class="solana-wallet-label" data-i18n="solanaWalletLabel">OFFICIAL SOLANA WALLET</span>
+            <span class="solana-verified-badge" data-i18n="solanaVerified">VERIFIED</span>
+          </div>
+          <div class="solana-wallet-row">
+            <code id="solana-wallet-address" class="solana-address">3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm</code>
+            <button id="solana-copy-btn" class="solana-copy-btn" type="button" data-i18n="solanaCopy">Copy Address</button>
+          </div>
+          <span id="solana-copy-status" class="visually-hidden" role="status" aria-live="polite"></span>
+        </div>
+
+        <div class="solana-actions">
+          <a
+            id="solana-wallet-link"
+            class="solana-action-primary"
+            href="solana:3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm"
+            data-i18n="solanaOpenWallet"
+          >Open in Solana Wallet →</a>
+          <a
+            id="solana-solscan-link"
+            class="solana-action-secondary"
+            href="https://solscan.io/account/3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-i18n="solanaVerifySolscan"
+          >Verify on Solscan ↗</a>
+        </div>
+
+        <section class="solana-verify" aria-labelledby="solana-verify-heading">
+          <h3 id="solana-verify-heading" class="visually-hidden" data-i18n="solanaVerifyHeading">Contribution verification</h3>
+          <ol class="solana-steps">
+            <li data-i18n="solanaStep1">01 · Send SOL or USDC</li>
+            <li data-i18n="solanaStep2">02 · Copy Transaction Signature</li>
+            <li data-i18n="solanaStep3">03 · Submit Proof for Verification</li>
+          </ol>
+
+          <form id="solana-proof-form" class="solana-proof-form" novalidate>
+            <div class="solana-form-grid">
+              <label class="solana-field">
+                <span data-i18n="solanaGithubLabel">GitHub Username (optional)</span>
+                <input
+                  id="solana-github-input"
+                  name="github"
+                  type="text"
+                  autocomplete="username"
+                  placeholder="@username"
+                >
+              </label>
+              <label class="solana-field">
+                <span data-i18n="solanaTxLabel">Solana Tx Signature or Solscan URL *</span>
+                <input
+                  id="solana-tx-input"
+                  name="tx"
+                  type="text"
+                  required
+                  placeholder="5xK9... or https://solscan.io/tx/..."
+                >
+              </label>
+            </div>
+
+            <div id="solana-tx-preview" class="solana-tx-preview" hidden>
+              <span data-i18n="solanaPreviewLabel">On-chain preview:</span>
+              <a id="solana-tx-preview-link" href="https://solscan.io/" target="_blank" rel="noopener noreferrer"></a>
+            </div>
+
+            <div class="solana-form-footer">
+              <button id="solana-proof-submit" class="solana-submit-btn" type="submit" data-i18n="solanaSubmitProof">
+                Submit Contribution Proof →
+              </button>
+              <p id="solana-form-feedback" class="solana-form-feedback" role="status" aria-live="polite" hidden></p>
+            </div>
+          </form>
+        </section>
+      </div>
     </div>
   </dialog>
 </body>

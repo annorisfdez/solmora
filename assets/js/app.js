@@ -322,32 +322,7 @@
       breakfastImgAlt:
         'Orange marmalade on warm sourdough toast with espresso in soft morning light',
       cheeseboardImgAlt:
-        'Artisan cheeses, fresh cut figs, crackers, walnuts and fig preserve on a rustic wooden board',
-      sponsorLabel: 'Sponsor',
-      solanaCloseAria: 'Close Solana sponsorship dialog',
-      solanaNetworkBadge: 'SOLANA MAINNET · SOL / USDC',
-      solanaQrAlt: 'Solana Pay QR code for Solmora official sponsorship wallet',
-      solanaQrHelp: 'Scan with Phantom, Solflare, Backpack, or any Solana Pay wallet',
-      solanaEyebrow: 'WEB3 SPONSORSHIP & OPEN-SOURCE SUPPORT',
-      solanaTitle: 'SUPPORT SOLMORA WITH SOLANA',
-      solanaIntro:
-        'Sponsor the open-source Solmora Mediterranean pantry showcase or verify your contribution on-chain via the Solana Network (SOL or USDC).',
-      solanaWalletLabel: 'OFFICIAL SOLANA WALLET',
-      solanaVerified: 'VERIFIED',
-      solanaCopy: 'Copy Address',
-      solanaCopied: 'Copied ✓',
-      solanaOpenWallet: 'Open in Solana Wallet →',
-      solanaVerifySolscan: 'Verify on Solscan ↗',
-      solanaVerifyHeading: 'Contribution verification',
-      solanaStep1: '01 · Send SOL or USDC',
-      solanaStep2: '02 · Copy Transaction Signature',
-      solanaStep3: '03 · Submit Proof for Verification',
-      solanaGithubLabel: 'GitHub Username (optional)',
-      solanaTxLabel: 'Solana Tx Signature or Solscan URL *',
-      solanaPreviewLabel: 'On-chain preview:',
-      solanaSubmitProof: 'Submit Contribution Proof →',
-      solanaTxRequired: 'Please enter a Solana transaction signature or Solscan URL.',
-      solanaProofOpened: 'GitHub verification issue opened in a new tab.'
+        'Artisan cheeses, fresh cut figs, crackers, walnuts and fig preserve on a rustic wooden board'
     },
     es: {
       docTitle: 'Solmora — Un poco de sol, en conserva.',
@@ -436,32 +411,7 @@
       breakfastImgAlt:
         'Mermelada de naranja sobre pan tostado de masa madre junto a un espresso bajo luz suave de mañana',
       cheeseboardImgAlt:
-        'Quesos artesanos, higos frescos cortados, galletas saladas, nueces y confitura de higo sobre tabla de madera rústica',
-      sponsorLabel: 'Patrocinar',
-      solanaCloseAria: 'Cerrar diálogo de patrocinio con Solana',
-      solanaNetworkBadge: 'SOLANA MAINNET · SOL / USDC',
-      solanaQrAlt: 'Código QR de Solana Pay para la cartera oficial de patrocinio de Solmora',
-      solanaQrHelp: 'Escanea con Phantom, Solflare, Backpack o cualquier cartera compatible con Solana Pay',
-      solanaEyebrow: 'PATROCINIO WEB3 Y APOYO OPEN-SOURCE',
-      solanaTitle: 'APOYA A SOLMORA CON SOLANA',
-      solanaIntro:
-        'Patrocina la vitrina open-source de la despensa mediterránea Solmora o verifica tu contribución on-chain en la red Solana (SOL o USDC).',
-      solanaWalletLabel: 'CARTERA OFICIAL DE SOLANA',
-      solanaVerified: 'VERIFICADA',
-      solanaCopy: 'Copiar dirección',
-      solanaCopied: 'Copiado ✓',
-      solanaOpenWallet: 'Abrir en cartera Solana →',
-      solanaVerifySolscan: 'Verificar en Solscan ↗',
-      solanaVerifyHeading: 'Verificación de contribución',
-      solanaStep1: '01 · Envía SOL o USDC',
-      solanaStep2: '02 · Copia la firma de transacción',
-      solanaStep3: '03 · Envía el comprobante para verificación',
-      solanaGithubLabel: 'Usuario de GitHub (opcional)',
-      solanaTxLabel: 'Firma Tx de Solana o URL de Solscan *',
-      solanaPreviewLabel: 'Vista previa on-chain:',
-      solanaSubmitProof: 'Enviar comprobante de contribución →',
-      solanaTxRequired: 'Ingresa una firma de transacción de Solana o una URL de Solscan.',
-      solanaProofOpened: 'Se abrió el issue de verificación en GitHub en una nueva pestaña.'
+        'Quesos artesanos, higos frescos cortados, galletas saladas, nueces y confitura de higo sobre tabla de madera rústica'
     }
   };
 
@@ -487,17 +437,6 @@
 
   const productDialog = document.getElementById('product-dialog');
   const privacyDialog = document.getElementById('privacy-dialog');
-  const solanaDialog = document.getElementById('solana-dialog');
-  const sponsorHeaderBtn = document.getElementById('sponsor-header-btn');
-  const solanaQrImg = document.getElementById('solana-qr-img');
-  const solanaCopyBtn = document.getElementById('solana-copy-btn');
-  const solanaCopyStatus = document.getElementById('solana-copy-status');
-  const solanaProofForm = document.getElementById('solana-proof-form');
-  const solanaGithubInput = document.getElementById('solana-github-input');
-  const solanaTxInput = document.getElementById('solana-tx-input');
-  const solanaTxPreview = document.getElementById('solana-tx-preview');
-  const solanaTxPreviewLink = document.getElementById('solana-tx-preview-link');
-  const solanaFormFeedback = document.getElementById('solana-form-feedback');
   const detailHero = productDialog?.querySelector('.detail-hero');
   const dialogPrev = document.getElementById('dialog-prev');
   const dialogNext = document.getElementById('dialog-next');
@@ -620,11 +559,6 @@
 
     productDialog?.querySelector('.dialog-close')?.setAttribute('aria-label', copy.dialogCloseAria);
     privacyDialog?.querySelector('.dialog-close')?.setAttribute('aria-label', copy.privacyCloseAria);
-    solanaDialog?.querySelector('.dialog-close')?.setAttribute('aria-label', copy.solanaCloseAria);
-    if (solanaQrImg) solanaQrImg.alt = copy.solanaQrAlt;
-    if (solanaCopyBtn && solanaCopyBtn.classList.contains('is-copied')) {
-      solanaCopyBtn.textContent = copy.solanaCopied;
-    }
 
     document.querySelectorAll('.jar-item').forEach(button => {
       const idx = normalizeIndex(Number(button.dataset.product));
@@ -697,15 +631,10 @@
         setMenu(false);
         menuToggle?.focus();
       } else if (event.key === 'Tab') {
-        const stops = [
-          langToggle,
-          sponsorHeaderBtn,
-          menuToggle,
-          ...menu.querySelectorAll('a, button')
-        ].filter(Boolean);
+        const stops = [langToggle, menuToggle, ...menu.querySelectorAll('a')].filter(Boolean);
         if (document.activeElement === menu) {
           event.preventDefault();
-          const targetStop = event.shiftKey ? menuToggle : menu.querySelector('a, button');
+          const targetStop = event.shiftKey ? menuToggle : menu.querySelector('a');
           targetStop?.focus();
           return;
         }
@@ -801,158 +730,6 @@
     if (!privacyDialog.open) {
       lastFocusedElement = document.activeElement instanceof HTMLElement ? document.activeElement : null;
       privacyDialog.showModal();
-    }
-  });
-
-  /* Solana Sponsorship & Contribution Verification Modal */
-  const SOLANA_WALLET_ADDRESS = '3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm';
-  const SOLANA_ISSUE_BASE = 'https://github.com/annoris/solmora/issues/new';
-  let solanaCopyTimer = 0;
-
-  const extractSolanaSignature = rawValue => {
-    const trimmed = String(rawValue || '').trim();
-    if (!trimmed) return '';
-    const urlMatch = trimmed.match(/solscan\.io\/tx\/([1-9A-HJ-NP-Za-km-z]{20,120})/i);
-    if (urlMatch) return urlMatch[1];
-    const clean = trimmed.replace(/^tx[:\s]+/i, '').split(/[?#\s]/)[0];
-    return /^[1-9A-HJ-NP-Za-km-z]{20,120}$/.test(clean) ? clean : '';
-  };
-
-  const openSolanaDialog = trigger => {
-    if (!solanaDialog) return;
-    const wasMenuOpen = Boolean(menu && !menu.hidden);
-    if (wasMenuOpen) {
-      setMenu(false);
-    }
-    if (!solanaDialog.open) {
-      lastFocusedElement =
-        wasMenuOpen
-          ? sponsorHeaderBtn || menuToggle
-          : trigger instanceof HTMLElement
-            ? trigger
-            : document.activeElement instanceof HTMLElement
-              ? document.activeElement
-              : null;
-      solanaDialog.showModal();
-    }
-    solanaDialog.scrollTop = 0;
-  };
-
-  document.querySelectorAll('[data-open-solana]').forEach(button => {
-    button.addEventListener('click', () => openSolanaDialog(button));
-  });
-
-  const copySolanaAddress = async () => {
-    try {
-      if (navigator.clipboard && window.isSecureContext) {
-        await navigator.clipboard.writeText(SOLANA_WALLET_ADDRESS);
-      } else {
-        const helper = document.createElement('textarea');
-        helper.value = SOLANA_WALLET_ADDRESS;
-        helper.setAttribute('readonly', '');
-        helper.style.position = 'fixed';
-        helper.style.opacity = '0';
-        document.body.appendChild(helper);
-        helper.select();
-        document.execCommand('copy');
-        helper.remove();
-      }
-    } catch {
-      // Fallback still gives feedback if clipboard API is restricted
-    }
-
-    if (!solanaCopyBtn) return;
-    const copy = UI_COPY[currentLang];
-    solanaCopyBtn.textContent = copy.solanaCopied;
-    solanaCopyBtn.classList.add('is-copied');
-    if (solanaCopyStatus) solanaCopyStatus.textContent = copy.solanaCopied;
-
-    window.clearTimeout(solanaCopyTimer);
-    solanaCopyTimer = window.setTimeout(() => {
-      const latestCopy = UI_COPY[currentLang];
-      solanaCopyBtn.textContent = latestCopy.solanaCopy;
-      solanaCopyBtn.classList.remove('is-copied');
-      if (solanaCopyStatus) solanaCopyStatus.textContent = '';
-    }, 2200);
-  };
-
-  solanaCopyBtn?.addEventListener('click', () => {
-    copySolanaAddress();
-  });
-
-  const syncSolscanPreview = () => {
-    if (!solanaTxInput || !solanaTxPreview || !solanaTxPreviewLink) return;
-    const sig = extractSolanaSignature(solanaTxInput.value);
-    if (sig) {
-      const txUrl = `https://solscan.io/tx/${encodeURIComponent(sig)}`;
-      solanaTxPreviewLink.href = txUrl;
-      solanaTxPreviewLink.textContent = txUrl;
-      solanaTxPreview.hidden = false;
-    } else {
-      solanaTxPreview.hidden = true;
-      solanaTxPreviewLink.textContent = '';
-      solanaTxPreviewLink.href = 'https://solscan.io/';
-    }
-    if (solanaFormFeedback && !solanaFormFeedback.hidden) {
-      solanaFormFeedback.hidden = true;
-      solanaFormFeedback.classList.remove('is-success');
-    }
-  };
-
-  solanaTxInput?.addEventListener('input', syncSolscanPreview);
-
-  solanaProofForm?.addEventListener('submit', event => {
-    event.preventDefault();
-    if (!solanaTxInput) return;
-
-    const copy = UI_COPY[currentLang];
-    const rawTx = solanaTxInput.value.trim();
-    const extractedSig = extractSolanaSignature(rawTx);
-    const sigValue = extractedSig || rawTx;
-
-    if (!sigValue) {
-      if (solanaFormFeedback) {
-        solanaFormFeedback.textContent = copy.solanaTxRequired;
-        solanaFormFeedback.classList.remove('is-success');
-        solanaFormFeedback.hidden = false;
-      }
-      solanaTxInput.focus();
-      return;
-    }
-
-    const githubRaw = (solanaGithubInput?.value || '').trim().replace(/^@+/, '');
-    const githubHandle = githubRaw ? `@${githubRaw}` : 'Anonymous';
-    const solscanTxUrl = extractedSig
-      ? `https://solscan.io/tx/${encodeURIComponent(extractedSig)}`
-      : rawTx;
-
-    const issueTitle = `Solana Sponsorship Proof — ${githubHandle}`;
-    const issueBody = [
-      '### Solana Sponsorship Verification',
-      '',
-      `- **Project:** Solmora`,
-      `- **Network:** Solana Mainnet (SOL / USDC)`,
-      `- **Official Wallet:** \`${SOLANA_WALLET_ADDRESS}\``,
-      `- **GitHub Username:** ${githubHandle}`,
-      `- **Transaction Signature:** \`${sigValue}\``,
-      `- **Solscan Verification:** ${solscanTxUrl}`,
-      '',
-      '_Submitted via the Solmora Solana Sponsorship & Contribution Verification modal._'
-    ].join('\n');
-
-    const params = new URLSearchParams({
-      title: issueTitle,
-      labels: 'sponsorship',
-      body: issueBody
-    });
-
-    const issueUrl = `${SOLANA_ISSUE_BASE}?${params.toString()}`;
-    window.open(issueUrl, '_blank', 'noopener,noreferrer');
-
-    if (solanaFormFeedback) {
-      solanaFormFeedback.textContent = copy.solanaProofOpened;
-      solanaFormFeedback.classList.add('is-success');
-      solanaFormFeedback.hidden = false;
     }
   });
 
